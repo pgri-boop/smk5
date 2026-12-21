@@ -16,92 +16,115 @@
 
         body {
             font-family: Arial, sans-serif;
-            background: #080f1e;
-            color: white;
+            background: #f3f8ff;
+            color: #183653;
         }
 
-        /* NAVBAR */
+        /* NAVIGASI */
 
         nav {
             display: flex;
             justify-content: space-between;
             align-items: center;
             padding: 20px 8%;
-            background: #0d1930;
-            border-bottom: 1px solid #20334f;
+            background: #ffffff;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 12px rgba(24, 54, 83, 0.08);
         }
 
         .logo {
             font-size: 19px;
             font-weight: bold;
-            color: #38bdf8;
+            color: #1769a8;
+        }
+
+        nav .menu {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
         }
 
         nav a {
-            color: white;
+            color: #34536f;
             text-decoration: none;
-            font-size: 14px;
+            font-size: 13px;
+            font-weight: 600;
+            transition: 0.3s;
         }
 
-        nav a:hover {
-            color: #38bdf8;
+        nav a:hover,
+        nav a.active {
+            color: #1685d4;
         }
 
         /* HEADER */
 
         .header {
-            padding: 75px 10% 45px;
-            background: linear-gradient(120deg, #102846, #080f1e);
+            padding: 70px 10% 60px;
+            background:
+                radial-gradient(circle at 85% 15%, #d7ebff 0, transparent 30%),
+                linear-gradient(120deg, #eaf4ff, #f5f9ff);
+            border-bottom: 1px solid #e0ecf8;
         }
 
         .nomor {
-            color: #38bdf8;
-            letter-spacing: 3px;
+            color: #1685d4;
+            letter-spacing: 2px;
             font-size: 13px;
+            font-weight: bold;
             margin-bottom: 18px;
         }
 
         .header h1 {
             font-size: 40px;
+            color: #153b5d;
             margin-bottom: 15px;
         }
 
         .header p {
-            color: #b8c5d9;
-            line-height: 1.7;
-            max-width: 650px;
+            color: #58728c;
+            line-height: 1.8;
+            max-width: 680px;
+            font-size: 15px;
         }
 
         /* KONTEN UTAMA */
 
         .container {
             padding: 55px 10%;
+            max-width: 1400px;
+            margin: auto;
         }
 
         .konten {
             display: grid;
             grid-template-columns: 0.9fr 1.1fr;
-            gap: 45px;
+            gap: 40px;
         }
 
         .pengertian h2 {
-            font-size: 26px;
+            font-size: 25px;
+            color: #153b5d;
             margin-bottom: 20px;
         }
 
         .pengertian p {
-            color: #b8c5d9;
+            color: #58728c;
             line-height: 1.9;
             margin-bottom: 18px;
+            font-size: 14px;
         }
 
         .kutipan {
             margin-top: 30px;
             padding: 22px;
-            background: #142a49;
-            border-left: 4px solid #38bdf8;
-            color: #dceeff;
-            line-height: 1.7;
+            background: #e4f1ff;
+            border-left: 4px solid #1685d4;
+            border-radius: 8px;
+            color: #285779;
+            line-height: 1.8;
             font-style: italic;
         }
 
@@ -118,32 +141,35 @@
             align-items: flex-start;
             gap: 18px;
             padding: 20px;
-            background: #111f35;
-            border: 1px solid #263c59;
-            border-radius: 8px;
+            background: #ffffff;
+            border: 1px solid #e0ebf7;
+            border-radius: 10px;
             transition: 0.3s;
+            box-shadow: 0 3px 12px rgba(24, 54, 83, 0.04);
         }
 
         .alasan:hover {
             transform: translateX(5px);
-            border-color: #38bdf8;
+            border-color: #8dc9f5;
+            box-shadow: 0 5px 18px rgba(24, 54, 83, 0.08);
         }
 
         .angka {
-            color: #38bdf8;
+            color: #1685d4;
             font-size: 22px;
             font-weight: bold;
         }
 
         .alasan h3 {
-            font-size: 17px;
+            font-size: 16px;
+            color: #214d70;
             margin-bottom: 8px;
         }
 
         .alasan p {
-            color: #b8c5d9;
-            font-size: 14px;
-            line-height: 1.7;
+            color: #66819b;
+            font-size: 13px;
+            line-height: 1.8;
         }
 
         /* CONTOH PENERAPAN */
@@ -154,49 +180,61 @@
 
         .contoh h2 {
             font-size: 25px;
+            color: #153b5d;
             margin-bottom: 20px;
         }
 
         table {
             width: 100%;
             border-collapse: collapse;
-            background: #111f35;
+            background: #ffffff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 15px rgba(24, 54, 83, 0.05);
         }
 
         th, td {
             padding: 16px;
-            border: 1px solid #263c59;
+            border: 1px solid #e0ebf7;
             text-align: left;
-            line-height: 1.6;
+            line-height: 1.7;
+            font-size: 14px;
         }
 
         th {
-            background: #17365c;
-            color: #38bdf8;
+            background: #dceeff;
+            color: #1769a8;
         }
 
         td {
-            color: #d4deec;
+            color: #58728c;
+        }
+
+        tr:hover td {
+            background: #f5faff;
         }
 
         /* PESAN PENUTUP */
 
         .pesan {
             margin-top: 45px;
-            padding: 25px;
+            padding: 28px;
             text-align: center;
-            background: #102846;
-            border-radius: 8px;
+            background: linear-gradient(120deg, #e2f1ff, #f0f7ff);
+            border: 1px solid #c8e2f8;
+            border-radius: 10px;
         }
 
         .pesan h3 {
-            color: #38bdf8;
+            color: #1769a8;
             margin-bottom: 12px;
+            font-size: 21px;
         }
 
         .pesan p {
-            color: #d4deec;
-            line-height: 1.7;
+            color: #58728c;
+            line-height: 1.8;
+            font-size: 14px;
         }
 
         /* TOMBOL NAVIGASI */
@@ -205,29 +243,33 @@
             display: flex;
             justify-content: space-between;
             margin-top: 55px;
+            gap: 15px;
         }
 
         .btn {
             display: inline-block;
             padding: 13px 22px;
-            border-radius: 6px;
+            border-radius: 7px;
             text-decoration: none;
             font-weight: bold;
-            font-size: 14px;
+            font-size: 13px;
+            transition: 0.3s;
         }
 
         .kembali {
-            color: white;
-            border: 1px solid #52647d;
+            color: #1769a8;
+            background: #ffffff;
+            border: 1px solid #b8d6ef;
         }
 
         .lanjut {
             color: white;
-            background: #1677e8;
+            background: #1677c8;
         }
 
         .btn:hover {
-            opacity: 0.8;
+            transform: translateY(-3px);
+            opacity: 0.9;
         }
 
         /* FOOTER */
@@ -235,17 +277,46 @@
         footer {
             padding: 25px;
             text-align: center;
-            background: #0d1930;
-            color: #8294ad;
+            background: #ffffff;
+            color: #66819b;
             font-size: 13px;
-            border-top: 1px solid #20334f;
+            border-top: 1px solid #e0ecf8;
         }
 
         /* RESPONSIVE */
 
-        @media (max-width: 768px) {
+        @media (max-width: 900px) {
+            nav {
+                padding: 18px 5%;
+            }
+
+            nav .menu {
+                gap: 12px;
+            }
+
+            nav a {
+                font-size: 12px;
+            }
+
+            .konten {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 14px;
+            }
+
+            nav .menu {
+                justify-content: center;
+                gap: 13px;
+            }
+
             .header {
-                padding: 60px 7% 35px;
+                padding: 55px 7% 40px;
             }
 
             .header h1 {
@@ -254,11 +325,6 @@
 
             .container {
                 padding: 40px 7%;
-            }
-
-            .konten {
-                grid-template-columns: 1fr;
-                gap: 35px;
             }
 
             .contoh {
@@ -275,6 +341,7 @@
 
             .btn {
                 padding: 12px 15px;
+                font-size: 12px;
             }
         }
     </style>
@@ -282,12 +349,19 @@
 
 <body>
 
-    <!-- NAVBAR -->
+    <!-- NAVIGASI -->
 
     <nav>
         <div class="logo">INTEGRITAS TKJ</div>
 
-        <a href="index.html">← Kembali ke Beranda</a>
+        <div class="menu">
+            <a href="index.html">Beranda</a>
+            <a href="interface2.html" class="active">Integritas</a>
+            <a href="interface3.html">Piagam</a>
+            <a href="interface4.html">Etika Digital</a>
+            <a href="interface5.html">Teknologi & AI</a>
+            <a href="interface6.html">Komitmen</a>
+        </div>
     </nav>
 
     <!-- HEADER -->
@@ -460,7 +534,7 @@
 
         <div class="navigasi">
             <a href="index.html" class="btn kembali">
-                ← Kembali
+                ← Kembali ke Beranda
             </a>
 
             <a href="interface3.html" class="btn lanjut">
