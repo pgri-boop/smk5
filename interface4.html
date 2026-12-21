@@ -4,293 +4,340 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Panduan Etika Digital - Integritas TKJ</title>
+    <title>Panduan Etika Digital - Kelas TKJ</title>
 
     <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
+            scroll-behavior: smooth;
         }
 
         body {
             font-family: Arial, sans-serif;
-            background: #080f1e;
-            color: white;
+            background: #f3f8ff;
+            color: #183653;
         }
 
         /* NAVIGASI */
-
         nav {
             display: flex;
             justify-content: space-between;
             align-items: center;
             padding: 20px 8%;
-            background: #0d1930;
-            border-bottom: 1px solid #263c59;
+            background: #ffffff;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 12px rgba(24,54,83,0.08);
         }
 
         .logo {
-            color: #38bdf8;
-            font-size: 20px;
+            font-size: 19px;
             font-weight: bold;
+            color: #1769a8;
+        }
+
+        nav .menu {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
         }
 
         nav a {
-            color: white;
+            color: #34536f;
             text-decoration: none;
-            font-size: 14px;
+            font-size: 13px;
+            font-weight: 600;
+            transition: 0.3s;
         }
 
-        nav a:hover {
-            color: #38bdf8;
+        nav a:hover,
+        nav a.active {
+            color: #1685d4;
         }
 
         /* HEADER */
-
         .header {
-            padding: 75px 10%;
-            background: linear-gradient(120deg, #102846, #080f1e);
+            padding: 65px 10%;
+            text-align: center;
+            background:
+                radial-gradient(circle at 85% 15%, #d7ebff 0, transparent 30%),
+                linear-gradient(120deg, #eaf4ff, #f5f9ff);
+            border-bottom: 1px solid #e0ecf8;
         }
 
         .nomor {
-            color: #38bdf8;
-            letter-spacing: 3px;
+            color: #1685d4;
+            letter-spacing: 2px;
             font-size: 13px;
+            font-weight: bold;
             margin-bottom: 18px;
         }
 
         .header h1 {
-            font-size: 42px;
-            margin-bottom: 18px;
+            font-size: 38px;
+            color: #153b5d;
+            margin-bottom: 15px;
         }
 
         .header p {
-            color: #b8c5d9;
+            color: #58728c;
             line-height: 1.8;
             max-width: 750px;
+            margin: auto;
+            font-size: 15px;
         }
 
-        /* PENGANTAR */
-
+        /* KONTEN */
         .container {
-            padding: 55px 10%;
+            max-width: 1200px;
+            padding: 55px 8%;
+            margin: auto;
         }
 
         .pengantar {
+            text-align: center;
             max-width: 850px;
-            margin-bottom: 45px;
+            margin: 0 auto 40px;
         }
 
         .pengantar h2 {
-            font-size: 26px;
+            color: #153b5d;
+            font-size: 25px;
             margin-bottom: 15px;
         }
 
         .pengantar p {
-            color: #b8c5d9;
-            line-height: 1.8;
+            color: #58728c;
+            line-height: 1.9;
+            font-size: 14px;
         }
 
-        /* DELAPAN PRINSIP */
-
-        .judul-bagian {
-            font-size: 25px;
-            margin-bottom: 25px;
-        }
-
+        /* KARTU ETIKA */
         .daftar-etika {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
-            gap: 18px;
+            gap: 20px;
         }
 
         .etika {
-            padding: 25px;
-            background: #111f35;
-            border: 1px solid #263c59;
-            border-radius: 8px;
+            display: flex;
+            gap: 16px;
+            background: #ffffff;
+            padding: 24px;
+            border: 1px solid #e0ebf7;
+            border-radius: 12px;
+            box-shadow: 0 3px 15px rgba(24,54,83,0.05);
             transition: 0.3s;
         }
 
         .etika:hover {
-            border-color: #38bdf8;
             transform: translateY(-4px);
+            border-color: #9bcff3;
+            box-shadow: 0 7px 20px rgba(24,54,83,0.08);
         }
 
-        .etika .angka {
-            color: #38bdf8;
-            font-size: 25px;
+        .angka {
+            flex-shrink: 0;
+            color: #1685d4;
+            background: #eaf4ff;
+            width: 38px;
+            height: 38px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
             font-weight: bold;
-            margin-bottom: 15px;
         }
 
         .etika h3 {
-            font-size: 18px;
-            margin-bottom: 12px;
+            color: #214d70;
+            font-size: 16px;
+            margin-bottom: 10px;
         }
 
         .etika p {
-            color: #b8c5d9;
-            font-size: 14px;
+            color: #58728c;
+            font-size: 13px;
             line-height: 1.8;
         }
 
         /* CYBERBULLYING */
-
-        .cyberbullying {
-            margin-top: 75px;
-            padding: 35px;
-            background: #171d30;
-            border: 1px solid #66404b;
-            border-radius: 10px;
+        .cyber {
+            margin-top: 60px;
         }
 
-        .cyberbullying h2 {
-            font-size: 28px;
-            color: #fb7185;
+        .judul-section {
+            color: #153b5d;
+            font-size: 25px;
+            margin-bottom: 20px;
+        }
+
+        .cyber-box {
+            background: #ffffff;
+            border: 1px solid #e0ebf7;
+            border-radius: 12px;
+            padding: 28px;
+            box-shadow: 0 3px 15px rgba(24,54,83,0.05);
+        }
+
+        .cyber-box h3 {
+            color: #1769a8;
+            font-size: 19px;
+            margin-bottom: 12px;
+        }
+
+        .cyber-box p {
+            color: #58728c;
+            font-size: 14px;
+            line-height: 1.8;
             margin-bottom: 15px;
         }
 
-        .cyberbullying > p {
-            color: #c5d4e8;
-            line-height: 1.8;
-            margin-bottom: 25px;
-        }
-
-        .contoh-bullying {
+        .contoh-cyber {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
             gap: 12px;
-            margin-bottom: 30px;
+            margin: 18px 0 25px;
         }
 
-        .contoh {
-            padding: 15px;
-            background: #252337;
-            border-left: 3px solid #fb7185;
-            color: #e2dce5;
-            font-size: 14px;
-            line-height: 1.7;
-        }
-
-        /* LANGKAH PENANGANAN */
-
-        .penanganan h3 {
-            font-size: 21px;
-            margin-bottom: 20px;
-            color: #38bdf8;
+        .contoh-item {
+            background: #f3f8ff;
+            border: 1px solid #e0ebf7;
+            border-radius: 8px;
+            padding: 13px;
+            color: #456781;
+            font-size: 13px;
+            line-height: 1.6;
         }
 
         .langkah {
-            display: flex;
-            gap: 15px;
-            align-items: flex-start;
-            margin-bottom: 17px;
+            padding-left: 22px;
         }
 
-        .nomor-langkah {
-            min-width: 30px;
-            height: 30px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: #1677e8;
-            border-radius: 50%;
-            font-weight: bold;
-            font-size: 13px;
+        .langkah li {
+            color: #58728c;
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 8px;
         }
 
-        .langkah p {
-            color: #c5d4e8;
-            line-height: 1.7;
+        /* PESAN */
+        .pesan {
+            margin-top: 35px;
+            padding: 28px;
+            text-align: center;
+            background: linear-gradient(120deg, #e2f1ff, #f0f7ff);
+            border: 1px solid #c8e2f8;
+            border-radius: 10px;
+        }
+
+        .pesan h3 {
+            color: #1769a8;
+            margin-bottom: 12px;
+            font-size: 21px;
+        }
+
+        .pesan p {
+            color: #58728c;
+            line-height: 1.8;
             font-size: 14px;
         }
 
-        /* PESAN PENUTUP */
-
-        .pengingat {
-            margin-top: 35px;
-            padding: 25px;
-            background: #102846;
-            border-left: 4px solid #38bdf8;
-            line-height: 1.8;
-            color: #dceeff;
-        }
-
         /* NAVIGASI BAWAH */
-
         .navigasi {
             display: flex;
             justify-content: space-between;
-            margin-top: 55px;
+            margin-top: 50px;
+            gap: 15px;
         }
 
         .btn {
             display: inline-block;
             padding: 13px 22px;
-            border-radius: 6px;
+            border-radius: 7px;
             text-decoration: none;
             font-weight: bold;
-            font-size: 14px;
+            font-size: 13px;
             transition: 0.3s;
         }
 
         .kembali {
-            color: white;
-            border: 1px solid #52647d;
+            color: #1769a8;
+            background: #ffffff;
+            border: 1px solid #b8d6ef;
         }
 
         .lanjut {
             color: white;
-            background: #1677e8;
+            background: #1677c8;
         }
 
         .btn:hover {
-            opacity: 0.8;
-            transform: translateY(-2px);
+            transform: translateY(-3px);
+            opacity: 0.9;
         }
 
         /* FOOTER */
-
         footer {
             padding: 25px;
             text-align: center;
-            background: #0d1930;
-            color: #8294ad;
+            background: #ffffff;
+            color: #66819b;
             font-size: 13px;
-            line-height: 1.8;
+            border-top: 1px solid #e0ecf8;
         }
 
         /* RESPONSIVE */
-
-        @media (max-width: 768px) {
+        @media (max-width: 850px) {
             nav {
                 padding: 18px 5%;
             }
 
+            nav .menu {
+                gap: 12px;
+            }
+
+            .daftar-etika {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 14px;
+            }
+
+            nav .menu {
+                justify-content: center;
+                gap: 13px;
+            }
+
             .header {
-                padding: 60px 7%;
+                padding: 50px 7% 40px;
             }
 
             .header h1 {
-                font-size: 32px;
+                font-size: 29px;
             }
 
             .container {
                 padding: 40px 7%;
             }
 
-            .daftar-etika {
+            .etika {
+                padding: 19px;
+            }
+
+            .contoh-cyber {
                 grid-template-columns: 1fr;
             }
 
-            .contoh-bullying {
-                grid-template-columns: 1fr;
-            }
-
-            .cyberbullying {
-                padding: 22px;
+            .cyber-box {
+                padding: 20px;
             }
 
             .navigasi {
@@ -308,106 +355,100 @@
 <body>
 
     <!-- NAVIGASI -->
-
     <nav>
         <div class="logo">INTEGRITAS TKJ</div>
 
-        <a href="index.html">← Kembali ke Beranda</a>
+        <div class="menu">
+            <a href="index.html">Beranda</a>
+            <a href="interface2.html">Integritas</a>
+            <a href="interface3.html">Piagam</a>
+            <a href="interface4.html" class="active">Etika Digital</a>
+            <a href="interface5.html">Teknologi & AI</a>
+            <a href="interface6.html">Komitmen</a>
+        </div>
     </nav>
 
     <!-- HEADER -->
-
     <header class="header">
-
-        <div class="nomor">04 / ETIKA DAN KEAMANAN DIGITAL</div>
+        <div class="nomor">04 / ETIKA DIGITAL</div>
 
         <h1>Panduan Etika Digital</h1>
 
         <p>
             Bijak dan Bertanggung Jawab di Ruang Digital.
-            Teknologi memberikan banyak kemudahan, tetapi
-            setiap pengguna tetap harus memperhatikan
-            kesopanan, keamanan, privasi, dan dampaknya
-            terhadap orang lain.
+            Gunakan teknologi dengan memperhatikan kesopanan,
+            keamanan, privasi, serta dampaknya terhadap orang lain.
         </p>
-
     </header>
 
+    <!-- KONTEN UTAMA -->
     <main class="container">
 
-        <!-- PENGANTAR -->
-
         <section class="pengantar">
-
-            <h2>Menjadi Pengguna Digital yang Bertanggung Jawab</h2>
+            <h2>8 Prinsip Etika Digital</h2>
 
             <p>
-                Etika digital merupakan pedoman perilaku dalam
-                menggunakan teknologi, internet, media sosial,
-                aplikasi komunikasi, dan berbagai platform digital.
-
-                Setiap peserta didik perlu memahami bahwa aktivitas
-                digital harus dilakukan dengan memperhatikan
-                kesopanan, keamanan, privasi, serta dampaknya
-                terhadap orang lain.
+                Etika digital merupakan pedoman perilaku dalam menggunakan
+                teknologi, internet, media sosial, aplikasi komunikasi,
+                dan berbagai platform digital. Setiap peserta didik perlu
+                menerapkan sikap yang baik ketika beraktivitas di dunia digital.
             </p>
-
         </section>
 
-        <!-- DELAPAN PRINSIP -->
+        <!-- DELAPAN PANDUAN -->
+        <section class="daftar-etika">
 
-        <section>
-
-            <h2 class="judul-bagian">
-                8 Prinsip Etika Digital
-            </h2>
-
-            <div class="daftar-etika">
-
-                <div class="etika">
-                    <div class="angka">01</div>
+            <div class="etika">
+                <div class="angka">01</div>
+                <div>
                     <h3>Berkomunikasi dengan Sopan</h3>
                     <p>
-                        Gunakan bahasa yang baik ketika berkomunikasi
-                        melalui grup kelas, forum diskusi, maupun
-                        media sosial. Hindari komentar yang menghina
-                        atau merendahkan orang lain.
+                        Gunakan bahasa yang baik ketika berkomunikasi melalui
+                        grup kelas, forum diskusi, maupun media sosial.
+                        Hindari komentar yang menghina atau merendahkan orang lain.
                     </p>
                 </div>
+            </div>
 
-                <div class="etika">
-                    <div class="angka">02</div>
+            <div class="etika">
+                <div class="angka">02</div>
+                <div>
                     <h3>Menjaga Privasi</h3>
                     <p>
-                        Jangan menyebarkan kata sandi, identitas,
-                        foto, nomor telepon, atau informasi pribadi
-                        orang lain tanpa izin.
+                        Jangan menyebarkan kata sandi, identitas, foto,
+                        nomor telepon, atau informasi pribadi orang lain
+                        tanpa izin.
                     </p>
                 </div>
+            </div>
 
-                <div class="etika">
-                    <div class="angka">03</div>
+            <div class="etika">
+                <div class="angka">03</div>
+                <div>
                     <h3>Menghargai Hak Cipta</h3>
                     <p>
-                        Cantumkan sumber ketika menggunakan gambar,
-                        video, artikel, kode program, maupun materi
-                        digital milik orang lain.
+                        Cantumkan sumber ketika menggunakan gambar, video,
+                        artikel, kode program, maupun materi digital
+                        milik orang lain.
                     </p>
                 </div>
+            </div>
 
-                <div class="etika">
-                    <div class="angka">04</div>
+            <div class="etika">
+                <div class="angka">04</div>
+                <div>
                     <h3>Menggunakan Internet secara Bertanggung Jawab</h3>
                     <p>
-                        Gunakan internet untuk mencari informasi,
-                        belajar, dan mengembangkan keterampilan.
-                        Hindari mengakses situs atau konten yang
-                        tidak sesuai dengan tujuan pembelajaran.
+                        Gunakan internet untuk mencari informasi, belajar,
+                        dan mengembangkan keterampilan. Hindari mengakses
+                        situs atau konten yang tidak sesuai dengan tujuan pembelajaran.
                     </p>
                 </div>
+            </div>
 
-                <div class="etika">
-                    <div class="angka">05</div>
+            <div class="etika">
+                <div class="angka">05</div>
+                <div>
                     <h3>Menghindari Cyberbullying</h3>
                     <p>
                         Jangan menghina, mengancam, mempermalukan,
@@ -415,151 +456,127 @@
                         merugikan teman melalui media digital.
                     </p>
                 </div>
+            </div>
 
-                <div class="etika">
-                    <div class="angka">06</div>
+            <div class="etika">
+                <div class="angka">06</div>
+                <div>
                     <h3>Menjaga Keamanan Akun</h3>
                     <p>
-                        Gunakan kata sandi yang kuat, jangan
-                        membagikan informasi login, dan selalu
-                        keluar dari akun setelah menggunakan
-                        perangkat bersama.
+                        Gunakan kata sandi yang kuat, jangan membagikan
+                        informasi login, dan selalu keluar dari akun
+                        setelah menggunakan perangkat bersama.
                     </p>
                 </div>
+            </div>
 
-                <div class="etika">
-                    <div class="angka">07</div>
+            <div class="etika">
+                <div class="angka">07</div>
+                <div>
                     <h3>Menghormati Perbedaan Pendapat</h3>
                     <p>
-                        Berikan tanggapan secara santun dan fokus
-                        pada pembahasan, bukan menyerang pribadi
-                        seseorang.
+                        Berikan tanggapan secara santun dan fokus pada
+                        pembahasan, bukan menyerang pribadi seseorang.
                     </p>
                 </div>
+            </div>
 
-                <div class="etika">
-                    <div class="angka">08</div>
+            <div class="etika">
+                <div class="angka">08</div>
+                <div>
                     <h3>Menggunakan Fasilitas Sekolah dengan Baik</h3>
                     <p>
-                        Gunakan komputer, jaringan internet,
-                        dan perangkat laboratorium sesuai
-                        ketentuan yang berlaku.
+                        Gunakan komputer, jaringan internet, dan perangkat
+                        laboratorium sesuai ketentuan yang berlaku.
                     </p>
                 </div>
-
             </div>
 
         </section>
 
         <!-- CYBERBULLYING -->
+        <section class="cyber">
 
-        <section class="cyberbullying">
+            <h2 class="judul-section">Kenali dan Cegah Cyberbullying</h2>
 
-            <h2>Kenali dan Hindari Cyberbullying</h2>
+            <div class="cyber-box">
 
-            <p>
-                Cyberbullying adalah tindakan perundungan
-                yang dilakukan melalui media digital.
-                Perilaku ini dapat merugikan orang lain
-                dan menciptakan lingkungan digital yang
-                tidak aman.
-            </p>
+                <h3>Apa Itu Cyberbullying?</h3>
 
-            <h3 style="margin-bottom: 18px;">
-                Contoh Tindakan Cyberbullying
-            </h3>
+                <p>
+                    Cyberbullying adalah tindakan perundungan yang dilakukan
+                    melalui media digital. Tindakan ini dapat terjadi melalui
+                    media sosial, pesan pribadi, grup percakapan, maupun
+                    platform online lainnya.
+                </p>
 
-            <div class="contoh-bullying">
+                <h3>Contoh Cyberbullying</h3>
 
-                <div class="contoh">
-                    Mengirim pesan hinaan kepada teman.
+                <div class="contoh-cyber">
+                    <div class="contoh-item">
+                        Mengirim pesan hinaan kepada teman.
+                    </div>
+
+                    <div class="contoh-item">
+                        Menyebarkan foto atau video untuk mempermalukan seseorang.
+                    </div>
+
+                    <div class="contoh-item">
+                        Mengolok-olok kemampuan teman dalam grup kelas.
+                    </div>
+
+                    <div class="contoh-item">
+                        Menyebarkan informasi pribadi tanpa izin.
+                    </div>
+
+                    <div class="contoh-item">
+                        Mengucilkan seseorang secara sengaja melalui ruang komunikasi digital.
+                    </div>
                 </div>
-
-                <div class="contoh">
-                    Menyebarkan foto atau video untuk mempermalukan seseorang.
-                </div>
-
-                <div class="contoh">
-                    Mengolok-olok kemampuan teman dalam grup kelas.
-                </div>
-
-                <div class="contoh">
-                    Menyebarkan informasi pribadi tanpa izin.
-                </div>
-
-                <div class="contoh">
-                    Mengucilkan seseorang secara sengaja melalui ruang komunikasi digital.
-                </div>
-
-            </div>
-
-            <!-- PENANGANAN -->
-
-            <div class="penanganan">
 
                 <h3>Apa yang Harus Dilakukan?</h3>
 
-                <div class="langkah">
-                    <div class="nomor-langkah">1</div>
-                    <p>Jangan membalas dengan tindakan yang sama.</p>
-                </div>
+                <ol class="langkah">
+                    <li>Jangan membalas dengan tindakan yang sama.</li>
+                    <li>Simpan bukti digital secara aman.</li>
+                    <li>Jangan menyebarkan ulang konten yang merugikan korban.</li>
+                    <li>Sampaikan laporan kepada guru, wali kelas, atau guru BK.</li>
+                    <li>Ikuti proses pendampingan dan penanganan sesuai kebijakan sekolah.</li>
+                </ol>
 
-                <div class="langkah">
-                    <div class="nomor-langkah">2</div>
-                    <p>Simpan bukti digital secara aman.</p>
-                </div>
-
-                <div class="langkah">
-                    <div class="nomor-langkah">3</div>
-                    <p>Jangan menyebarkan ulang konten yang merugikan korban.</p>
-                </div>
-
-                <div class="langkah">
-                    <div class="nomor-langkah">4</div>
-                    <p>Sampaikan laporan kepada guru, wali kelas, atau guru BK.</p>
-                </div>
-
-                <div class="langkah">
-                    <div class="nomor-langkah">5</div>
-                    <p>Ikuti proses pendampingan dan penanganan sesuai kebijakan sekolah.</p>
-                </div>
-
-            </div>
-
-            <!-- PENGINGAT -->
-
-            <div class="pengingat">
-                <strong>Ingat!</strong>
-
-                Jejak digital dapat tersimpan lama.
-                Pikirkan dampak sebelum mengunggah,
-                mengirim, atau membagikan sesuatu.
             </div>
 
         </section>
 
-        <!-- NAVIGASI -->
+        <!-- PESAN PENUTUP -->
+        <section class="pesan">
+            <h3>Ingat Jejak Digitalmu!</h3>
 
+            <p>
+                Jejak digital dapat tersimpan lama.
+                Pikirkan dampak sebelum mengunggah, mengirim,
+                atau membagikan sesuatu.
+            </p>
+        </section>
+
+        <!-- NAVIGASI BAWAH -->
         <div class="navigasi">
-
             <a href="interface3.html" class="btn kembali">
-                ← Sebelumnya
+                ← Kembali ke Piagam
             </a>
 
             <a href="interface5.html" class="btn lanjut">
-                Lanjut ke Penggunaan AI →
+                Lanjut ke Teknologi & AI →
             </a>
-
         </div>
 
     </main>
 
     <!-- FOOTER -->
-
     <footer>
         SMK Negeri 5 Semarang | Teknik Komputer dan Jaringan
-        <br>
-        Bijak dalam Teknologi, Santun dalam Berinteraksi.
+        <br><br>
+        Integritas Dimulai dari Kita.
     </footer>
 
 </body>
