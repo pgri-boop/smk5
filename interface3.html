@@ -11,236 +11,265 @@
             margin: 0;
             padding: 0;
             box-sizing: border-box;
+            scroll-behavior: smooth;
         }
 
         body {
             font-family: Arial, sans-serif;
-            background: #080f1e;
-            color: white;
+            background: #f3f8ff;
+            color: #183653;
         }
 
         /* NAVIGASI */
-
         nav {
             display: flex;
             justify-content: space-between;
             align-items: center;
             padding: 20px 8%;
-            background: #0d1930;
-            border-bottom: 1px solid #263c59;
+            background: #ffffff;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 12px rgba(24, 54, 83, 0.08);
         }
 
         .logo {
-            color: #38bdf8;
-            font-size: 20px;
+            font-size: 19px;
             font-weight: bold;
+            color: #1769a8;
+        }
+
+        nav .menu {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
         }
 
         nav a {
-            color: white;
+            color: #34536f;
             text-decoration: none;
-            font-size: 14px;
+            font-size: 13px;
+            font-weight: 600;
+            transition: 0.3s;
         }
 
-        nav a:hover {
-            color: #38bdf8;
+        nav a:hover,
+        nav a.active {
+            color: #1685d4;
         }
 
         /* HEADER */
-
         .header {
+            padding: 65px 10%;
             text-align: center;
-            padding: 75px 8% 55px;
-            background: linear-gradient(135deg, #102846, #080f1e);
+            background:
+                radial-gradient(circle at 85% 15%, #d7ebff 0, transparent 30%),
+                linear-gradient(120deg, #eaf4ff, #f5f9ff);
+            border-bottom: 1px solid #e0ecf8;
         }
 
         .nomor {
-            color: #38bdf8;
-            letter-spacing: 3px;
+            color: #1685d4;
+            letter-spacing: 2px;
             font-size: 13px;
-            margin-bottom: 20px;
+            font-weight: bold;
+            margin-bottom: 18px;
         }
 
         .header h1 {
             font-size: 38px;
-            line-height: 1.3;
-            margin-bottom: 18px;
-        }
-
-        .header p {
-            color: #b8c5d9;
-            line-height: 1.7;
-            max-width: 700px;
-            margin: auto;
-        }
-
-        /* PIAGAM */
-
-        .container {
-            max-width: 1100px;
-            margin: auto;
-            padding: 55px 25px;
-        }
-
-        .piagam {
-            background: #101f35;
-            border: 1px solid #41617f;
-            padding: 45px;
-            position: relative;
-        }
-
-        .garis-piagam {
-            border: 1px solid #38bdf8;
-            padding: 35px;
-        }
-
-        .judul-piagam {
-            text-align: center;
-            margin-bottom: 30px;
-        }
-
-        .judul-piagam .simbol {
-            font-size: 35px;
-            color: #38bdf8;
+            color: #153b5d;
             margin-bottom: 15px;
         }
 
-        .judul-piagam h2 {
-            font-size: 28px;
-            color: #e0f2fe;
-            margin-bottom: 12px;
+        .header p {
+            color: #58728c;
+            line-height: 1.8;
+            max-width: 750px;
+            margin: auto;
+            font-size: 15px;
         }
 
-        .judul-piagam p {
-            color: #a9bed5;
-            font-size: 14px;
-            letter-spacing: 1px;
+        /* KONTEN */
+        .container {
+            max-width: 1200px;
+            padding: 55px 8%;
+            margin: auto;
         }
 
         .pengantar {
-            color: #c5d4e8;
-            line-height: 1.9;
             text-align: center;
-            max-width: 800px;
-            margin: 0 auto 35px;
+            max-width: 850px;
+            margin: 0 auto 40px;
         }
 
-        .daftar-komitmen {
+        .pengantar h2 {
+            color: #153b5d;
+            font-size: 25px;
+            margin-bottom: 15px;
+        }
+
+        .pengantar p {
+            color: #58728c;
+            line-height: 1.9;
+            font-size: 14px;
+        }
+
+        /* DAFTAR PIAGAM */
+        .daftar-piagam {
             display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 16px;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
         }
 
-        .komitmen {
-            display: flex;
-            gap: 15px;
-            padding: 20px;
-            background: #142a49;
-            border-left: 3px solid #38bdf8;
+        .piagam {
+            background: #ffffff;
+            padding: 25px;
+            border: 1px solid #e0ebf7;
+            border-radius: 12px;
+            box-shadow: 0 3px 15px rgba(24, 54, 83, 0.05);
+            transition: 0.3s;
         }
 
-        .nomor-komitmen {
-            color: #38bdf8;
-            font-size: 21px;
+        .piagam:hover {
+            transform: translateY(-5px);
+            border-color: #9bcff3;
+            box-shadow: 0 7px 20px rgba(24, 54, 83, 0.09);
+        }
+
+        .nomor-piagam {
+            display: inline-block;
+            color: #1685d4;
+            background: #eaf4ff;
+            padding: 8px 13px;
+            border-radius: 7px;
+            font-size: 14px;
             font-weight: bold;
+            margin-bottom: 15px;
         }
 
-        .komitmen h3 {
-            font-size: 16px;
-            margin-bottom: 10px;
+        .piagam h3 {
+            color: #214d70;
+            font-size: 17px;
+            margin-bottom: 13px;
         }
 
-        .komitmen ul {
-            padding-left: 18px;
-            color: #b8c5d9;
+        .piagam ul {
+            padding-left: 20px;
         }
 
-        .komitmen li {
+        .piagam li {
+            color: #58728c;
             font-size: 13px;
-            line-height: 1.7;
-            margin-bottom: 5px;
+            line-height: 1.8;
+            margin-bottom: 7px;
         }
 
         /* PERNYATAAN */
-
         .pernyataan {
-            margin-top: 35px;
-            padding: 30px;
-            background: #0b192c;
-            border: 1px solid #315273;
+            margin-top: 45px;
+            padding: 35px;
             text-align: center;
+            background: linear-gradient(120deg, #e2f1ff, #f0f7ff);
+            border: 1px solid #c8e2f8;
+            border-radius: 12px;
         }
 
-        .pernyataan h3 {
-            color: #38bdf8;
-            font-size: 21px;
-            margin-bottom: 18px;
+        .pernyataan h2 {
+            color: #1769a8;
+            font-size: 23px;
+            margin-bottom: 20px;
         }
 
         .pernyataan p {
-            color: #d2deec;
+            color: #456781;
+            font-size: 14px;
             line-height: 1.9;
-            font-style: italic;
+            margin-bottom: 15px;
         }
 
-        .slogan {
-            text-align: center;
-            margin-top: 35px;
-            color: #38bdf8;
+        .penutup {
+            color: #1769a8;
             font-weight: bold;
-            font-size: 17px;
-            line-height: 1.8;
+            margin-top: 20px;
         }
 
         /* NAVIGASI BAWAH */
-
         .navigasi {
             display: flex;
             justify-content: space-between;
-            margin-top: 45px;
+            margin-top: 50px;
+            gap: 15px;
         }
 
         .btn {
             display: inline-block;
             padding: 13px 22px;
-            border-radius: 5px;
+            border-radius: 7px;
             text-decoration: none;
-            font-size: 14px;
             font-weight: bold;
+            font-size: 13px;
             transition: 0.3s;
         }
 
         .kembali {
-            border: 1px solid #52647d;
-            color: white;
+            color: #1769a8;
+            background: #ffffff;
+            border: 1px solid #b8d6ef;
         }
 
         .lanjut {
-            background: #1677e8;
             color: white;
+            background: #1677c8;
         }
 
         .btn:hover {
-            opacity: 0.8;
-            transform: translateY(-2px);
+            transform: translateY(-3px);
+            opacity: 0.9;
         }
 
         /* FOOTER */
-
         footer {
-            text-align: center;
             padding: 25px;
-            background: #0d1930;
-            color: #8294ad;
+            text-align: center;
+            background: #ffffff;
+            color: #66819b;
             font-size: 13px;
-            line-height: 1.8;
+            border-top: 1px solid #e0ecf8;
         }
 
         /* RESPONSIVE */
+        @media (max-width: 900px) {
+            nav {
+                padding: 18px 5%;
+            }
 
-        @media (max-width: 768px) {
+            nav .menu {
+                gap: 12px;
+            }
+
+            nav a {
+                font-size: 12px;
+            }
+
+            .daftar-piagam {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 14px;
+            }
+
+            nav .menu {
+                justify-content: center;
+                gap: 13px;
+            }
+
             .header {
-                padding: 60px 7% 40px;
+                padding: 50px 7% 40px;
             }
 
             .header h1 {
@@ -248,27 +277,15 @@
             }
 
             .container {
-                padding: 35px 5%;
+                padding: 40px 7%;
             }
 
             .piagam {
-                padding: 15px;
-            }
-
-            .garis-piagam {
-                padding: 18px;
-            }
-
-            .judul-piagam h2 {
-                font-size: 22px;
-            }
-
-            .daftar-komitmen {
-                grid-template-columns: 1fr;
+                padding: 20px;
             }
 
             .pernyataan {
-                padding: 22px;
+                padding: 25px 18px;
             }
 
             .navigasi {
@@ -286,187 +303,137 @@
 <body>
 
     <!-- NAVIGASI -->
-
     <nav>
         <div class="logo">INTEGRITAS TKJ</div>
 
-        <a href="index.html">← Kembali ke Beranda</a>
+        <div class="menu">
+            <a href="index.html">Beranda</a>
+            <a href="interface2.html">Integritas</a>
+            <a href="interface3.html" class="active">Piagam</a>
+            <a href="interface4.html">Etika Digital</a>
+            <a href="interface5.html">Teknologi & AI</a>
+            <a href="interface6.html">Komitmen</a>
+        </div>
     </nav>
 
     <!-- HEADER -->
-
     <header class="header">
-        <div class="nomor">03 / KOMITMEN BERSAMA</div>
+        <div class="nomor">03 / PIAGAM INTEGRITAS</div>
 
-        <h1>Piagam Integritas Akademik<br>Kelas TKJ</h1>
+        <h1>Piagam Integritas Akademik Kelas TKJ</h1>
 
         <p>
-            Komitmen bersama untuk membangun lingkungan
-            pembelajaran yang jujur, disiplin, bertanggung jawab,
-            dan saling menghargai.
+            Komitmen bersama untuk membangun lingkungan pembelajaran
+            yang jujur, disiplin, bertanggung jawab, dan saling menghargai.
         </p>
     </header>
 
-    <!-- ISI PIAGAM -->
-
+    <!-- KONTEN UTAMA -->
     <main class="container">
 
-        <section class="piagam">
-            <div class="garis-piagam">
+        <section class="pengantar">
+            <h2>Komitmen Bersama Warga Kelas TKJ</h2>
 
-                <div class="judul-piagam">
-                    <div class="simbol">✦</div>
-
-                    <h2>PIAGAM INTEGRITAS</h2>
-
-                    <p>WARGA KELAS TEKNIK KOMPUTER DAN JARINGAN</p>
-                </div>
-
-                <div class="pengantar">
-                    Piagam Integritas Akademik merupakan kesepakatan
-                    bersama untuk membangun lingkungan pembelajaran
-                    yang jujur, disiplin, bertanggung jawab, dan saling
-                    menghargai.
-
-                    <br><br>
-
-                    Kami, seluruh warga kelas TKJ, berkomitmen
-                    menerapkan prinsip-prinsip berikut.
-                </div>
-
-                <div class="daftar-komitmen">
-
-                    <!-- 1 -->
-
-                    <div class="komitmen">
-                        <div class="nomor-komitmen">01</div>
-
-                        <div>
-                            <h3>Jujur dalam Mengerjakan Tugas</h3>
-                            <ul>
-                                <li>Mengerjakan tugas sesuai kemampuan dan usaha sendiri.</li>
-                                <li>Tidak menyalin pekerjaan teman tanpa pengakuan.</li>
-                                <li>Tidak mengakui hasil pekerjaan orang lain sebagai karya pribadi.</li>
-                                <li>Menyampaikan hasil praktik sesuai kondisi sebenarnya.</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- 2 -->
-
-                    <div class="komitmen">
-                        <div class="nomor-komitmen">02</div>
-
-                        <div>
-                            <h3>Menghargai Karya Orang Lain</h3>
-                            <ul>
-                                <li>Mencantumkan sumber ketika menggunakan kode, gambar, artikel, dan tutorial.</li>
-                                <li>Tidak mengambil karya orang lain tanpa memberikan pengakuan.</li>
-                                <li>Menghormati hak cipta dan ketentuan penggunaan materi digital.</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- 3 -->
-
-                    <div class="komitmen">
-                        <div class="nomor-komitmen">03</div>
-
-                        <div>
-                            <h3>Bertanggung Jawab dalam Menggunakan AI</h3>
-                            <ul>
-                                <li>Menggunakan AI sebagai alat bantu belajar.</li>
-                                <li>Memeriksa kebenaran informasi yang diberikan AI.</li>
-                                <li>Memahami hasil pekerjaan yang dibantu oleh AI.</li>
-                                <li>Tidak menyerahkan hasil AI sebagai karya pribadi tanpa pengakuan yang sesuai.</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- 4 -->
-
-                    <div class="komitmen">
-                        <div class="nomor-komitmen">04</div>
-
-                        <div>
-                            <h3>Bertanggung Jawab dalam Praktik TKJ</h3>
-                            <ul>
-                                <li>Menggunakan perangkat laboratorium sesuai aturan.</li>
-                                <li>Tidak mengakses jaringan atau akun tanpa izin.</li>
-                                <li>Tidak mengubah konfigurasi perangkat milik orang lain tanpa kewenangan.</li>
-                                <li>Melaporkan hasil pengujian secara jujur.</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- 5 -->
-
-                    <div class="komitmen">
-                        <div class="nomor-komitmen">05</div>
-
-                        <div>
-                            <h3>Menghormati Sesama</h3>
-                            <ul>
-                                <li>Menghargai perbedaan kemampuan dan pendapat.</li>
-                                <li>Tidak mengejek teman yang mengalami kesulitan belajar.</li>
-                                <li>Membantu teman yang membutuhkan pendampingan.</li>
-                                <li>Menghindari tindakan bullying dan cyberbullying.</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- 6 -->
-
-                    <div class="komitmen">
-                        <div class="nomor-komitmen">06</div>
-
-                        <div>
-                            <h3>Menjaga Lingkungan Digital yang Aman</h3>
-                            <ul>
-                                <li>Menjaga kerahasiaan kata sandi dan informasi pribadi.</li>
-                                <li>Tidak menyebarkan foto atau data orang lain tanpa izin.</li>
-                                <li>Menggunakan bahasa yang sopan dalam komunikasi digital.</li>
-                                <li>Melaporkan tindakan yang merugikan atau membahayakan orang lain.</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                </div>
-
-                <!-- PERNYATAAN -->
-
-                <div class="pernyataan">
-                    <h3>Pernyataan Komitmen</h3>
-
-                    <p>
-                        “Kami memahami bahwa kesalahan merupakan bagian
-                        dari proses belajar. Oleh karena itu, kami
-                        bersedia memperbaiki kesalahan, menerima masukan,
-                        dan terus mengembangkan diri menjadi pribadi
-                        yang berintegritas.
-
-                        <br><br>
-
-                        Jujur dalam belajar, bertanggung jawab dalam
-                        bertindak, dan saling menghargai dalam setiap
-                        interaksi.”
-                    </p>
-                </div>
-
-                <div class="slogan">
-                    JUJUR DALAM BELAJAR<br>
-                    BERTANGGUNG JAWAB DALAM BERTINDAK<br>
-                    SALING MENGHARGAI DALAM SETIAP INTERAKSI
-                </div>
-
-            </div>
+            <p>
+                Piagam Integritas Akademik merupakan kesepakatan bersama
+                untuk membangun lingkungan pembelajaran yang jujur,
+                disiplin, bertanggung jawab, dan saling menghargai.
+                Kami, seluruh warga kelas TKJ, berkomitmen menerapkan
+                prinsip-prinsip berikut.
+            </p>
         </section>
 
-        <!-- TOMBOL NAVIGASI -->
+        <!-- ENAM PRINSIP -->
+        <section class="daftar-piagam">
 
+            <div class="piagam">
+                <div class="nomor-piagam">01</div>
+                <h3>Jujur dalam Mengerjakan Tugas</h3>
+                <ul>
+                    <li>Mengerjakan tugas sesuai kemampuan dan usaha sendiri.</li>
+                    <li>Tidak menyalin pekerjaan teman tanpa pengakuan.</li>
+                    <li>Tidak mengakui hasil pekerjaan orang lain sebagai karya pribadi.</li>
+                    <li>Menyampaikan hasil praktik sesuai kondisi sebenarnya.</li>
+                </ul>
+            </div>
+
+            <div class="piagam">
+                <div class="nomor-piagam">02</div>
+                <h3>Menghargai Karya Orang Lain</h3>
+                <ul>
+                    <li>Mencantumkan sumber ketika menggunakan kode, gambar, artikel, dan tutorial.</li>
+                    <li>Tidak mengambil karya orang lain tanpa memberikan pengakuan.</li>
+                    <li>Menghormati hak cipta dan ketentuan penggunaan materi digital.</li>
+                </ul>
+            </div>
+
+            <div class="piagam">
+                <div class="nomor-piagam">03</div>
+                <h3>Bertanggung Jawab dalam Menggunakan AI</h3>
+                <ul>
+                    <li>Menggunakan AI sebagai alat bantu belajar.</li>
+                    <li>Memeriksa kebenaran informasi yang diberikan AI.</li>
+                    <li>Memahami hasil pekerjaan yang dibantu oleh AI.</li>
+                    <li>Tidak menyerahkan hasil AI sebagai karya pribadi tanpa pengakuan yang sesuai.</li>
+                </ul>
+            </div>
+
+            <div class="piagam">
+                <div class="nomor-piagam">04</div>
+                <h3>Bertanggung Jawab dalam Praktik TKJ</h3>
+                <ul>
+                    <li>Menggunakan perangkat laboratorium sesuai aturan.</li>
+                    <li>Tidak mengakses jaringan atau akun tanpa izin.</li>
+                    <li>Tidak mengubah konfigurasi perangkat milik orang lain tanpa kewenangan.</li>
+                    <li>Melaporkan hasil pengujian secara jujur.</li>
+                </ul>
+            </div>
+
+            <div class="piagam">
+                <div class="nomor-piagam">05</div>
+                <h3>Menghormati Sesama</h3>
+                <ul>
+                    <li>Menghargai perbedaan kemampuan dan pendapat.</li>
+                    <li>Tidak mengejek teman yang mengalami kesulitan belajar.</li>
+                    <li>Membantu teman yang membutuhkan pendampingan.</li>
+                    <li>Menghindari tindakan bullying dan cyberbullying.</li>
+                </ul>
+            </div>
+
+            <div class="piagam">
+                <div class="nomor-piagam">06</div>
+                <h3>Menjaga Lingkungan Digital yang Aman</h3>
+                <ul>
+                    <li>Menjaga kerahasiaan kata sandi dan informasi pribadi.</li>
+                    <li>Tidak menyebarkan foto atau data orang lain tanpa izin.</li>
+                    <li>Menggunakan bahasa yang sopan dalam komunikasi digital.</li>
+                    <li>Melaporkan tindakan yang merugikan atau membahayakan orang lain.</li>
+                </ul>
+            </div>
+
+        </section>
+
+        <!-- PERNYATAAN KOMITMEN -->
+        <section class="pernyataan">
+            <h2>Pernyataan Komitmen</h2>
+
+            <p>
+                "Kami memahami bahwa kesalahan merupakan bagian dari
+                proses belajar. Oleh karena itu, kami bersedia memperbaiki
+                kesalahan, menerima masukan, dan terus mengembangkan diri
+                menjadi pribadi yang berintegritas."
+            </p>
+
+            <p class="penutup">
+                Jujur dalam belajar, bertanggung jawab dalam bertindak,
+                dan saling menghargai dalam setiap interaksi.
+            </p>
+        </section>
+
+        <!-- NAVIGASI BAWAH -->
         <div class="navigasi">
             <a href="interface2.html" class="btn kembali">
-                ← Sebelumnya
+                ← Kembali ke Integritas
             </a>
 
             <a href="interface4.html" class="btn lanjut">
@@ -477,10 +444,9 @@
     </main>
 
     <!-- FOOTER -->
-
     <footer>
         SMK Negeri 5 Semarang | Teknik Komputer dan Jaringan
-        <br>
+        <br><br>
         Integritas Dimulai dari Kita.
     </footer>
 
