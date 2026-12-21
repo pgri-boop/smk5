@@ -1,0 +1,438 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Komitmen Bersama | Integritas Digital TKJ</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #081426;
+    color: #eaf2ff;
+    line-height: 1.7;
+}
+
+header {
+    background: #0d1e36;
+    padding: 20px 7%;
+    border-bottom: 1px solid #1e3b60;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 17px;
+    font-weight: bold;
+    color: #55b7ff;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #c5d5e9;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+nav a:hover,
+nav a.active {
+    color: #55b7ff;
+}
+
+.container {
+    width: 86%;
+    max-width: 1050px;
+    margin: auto;
+}
+
+.hero {
+    text-align: center;
+    padding: 75px 0 45px;
+}
+
+.label {
+    display: inline-block;
+    color: #55b7ff;
+    background: #102b49;
+    border: 1px solid #28649a;
+    padding: 6px 15px;
+    border-radius: 30px;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #55b7ff;
+}
+
+.hero p {
+    max-width: 750px;
+    margin: auto;
+    color: #aebed2;
+    font-size: 15px;
+}
+
+.intro {
+    background: #10233d;
+    border: 1px solid #23466d;
+    border-left: 4px solid #39a9ff;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 45px;
+}
+
+.intro p {
+    color: #c8d7e9;
+    font-size: 14px;
+}
+
+.section-title {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.section-desc {
+    color: #aebed2;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.commitment {
+    background: #10233d;
+    border: 1px solid #28649a;
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+.commitment h2 {
+    color: #55b7ff;
+    text-align: center;
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.commitment .subtitle {
+    text-align: center;
+    color: #aebed2;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.commitment-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.item {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    background: #0b1b30;
+    border: 1px solid #203e60;
+    border-radius: 10px;
+    padding: 16px;
+}
+
+.number {
+    min-width: 32px;
+    height: 32px;
+    background: #1769a8;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.item p {
+    color: #d5e4f5;
+    font-size: 13px;
+}
+
+.declaration {
+    background: linear-gradient(135deg, #123d65, #10233d);
+    border: 1px solid #3476aa;
+    border-radius: 15px;
+    padding: 35px;
+    text-align: center;
+    margin: 35px 0;
+}
+
+.declaration h2 {
+    color: #55b7ff;
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+.declaration p {
+    color: #d5e4f5;
+    font-size: 15px;
+    max-width: 750px;
+    margin: auto;
+}
+
+.signature {
+    margin-top: 25px;
+    color: #55b7ff;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.closing {
+    text-align: center;
+    padding: 35px 15px;
+    margin-bottom: 25px;
+}
+
+.closing h2 {
+    font-size: 27px;
+    color: #55b7ff;
+    margin-bottom: 15px;
+}
+
+.closing .slogan {
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.closing p {
+    color: #aebed2;
+    font-size: 14px;
+}
+
+.page-nav {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    border-top: 1px solid #23466d;
+    padding: 25px 0 45px;
+    margin-top: 20px;
+}
+
+.page-nav a {
+    text-decoration: none;
+    color: #eaf2ff;
+    background: #12365a;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.page-nav a:hover {
+    background: #1769a8;
+}
+
+footer {
+    text-align: center;
+    padding: 22px;
+    background: #0d1e36;
+    color: #8297b1;
+    font-size: 12px;
+}
+
+@media (max-width: 750px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 13px;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .commitment-list {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        width: 90%;
+    }
+
+    .commitment {
+        padding: 20px;
+    }
+
+    .declaration {
+        padding: 25px 18px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">INTEGRITAS DIGITAL TKJ</div>
+
+    <nav>
+        <a href="index.html">Beranda</a>
+        <a href="interface2.html">Integritas</a>
+        <a href="interface3.html">Piagam</a>
+        <a href="interface4.html">Etika Digital</a>
+        <a href="interface5.html">Teknologi & AI</a>
+        <a href="interface6.html" class="active">Komitmen</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <div class="label">HALAMAN 06 • PENUTUP KAMPANYE</div>
+
+        <h1>Mulai dari Diri Sendiri,<br>
+        <span>Bangun Budaya Berintegritas!</span></h1>
+
+        <p>
+            Perubahan besar dimulai dari kebiasaan kecil yang dilakukan
+            dengan jujur dan bertanggung jawab.
+        </p>
+    </section>
+
+    <section class="intro">
+        <p>
+            Integritas bukan hanya aturan yang harus dibaca, tetapi nilai
+            yang harus diterapkan dalam kehidupan sehari-hari.
+            <br><br>
+            Setiap warga kelas TKJ memiliki tanggung jawab untuk menciptakan
+            lingkungan pembelajaran yang jujur, aman, nyaman, dan saling
+            menghargai.
+            <br><br>
+            Perubahan dapat dimulai dari kebiasaan sederhana, seperti
+            mengerjakan tugas sendiri, menghargai karya teman, menggunakan
+            AI secara bertanggung jawab, menjaga privasi, dan tidak
+            melakukan perundungan.
+        </p>
+    </section>
+
+    <section>
+        <h2 class="section-title">Deklarasi Komitmen Integritas Akademik</h2>
+        <p class="section-desc">
+            Delapan komitmen yang perlu diterapkan oleh setiap peserta didik.
+        </p>
+
+        <div class="commitment">
+
+            <h2>Komitmen Warga Kelas TKJ</h2>
+            <p class="subtitle">Saya sebagai peserta didik berkomitmen untuk:</p>
+
+            <div class="commitment-list">
+
+                <div class="item">
+                    <div class="number">1</div>
+                    <p>Menjunjung tinggi kejujuran dalam setiap kegiatan pembelajaran.</p>
+                </div>
+
+                <div class="item">
+                    <div class="number">2</div>
+                    <p>Tidak melakukan plagiarisme dan kecurangan akademik.</p>
+                </div>
+
+                <div class="item">
+                    <div class="number">3</div>
+                    <p>Menggunakan teknologi dan AI secara bijak serta bertanggung jawab.</p>
+                </div>
+
+                <div class="item">
+                    <div class="number">4</div>
+                    <p>Menghargai hak cipta dan karya orang lain.</p>
+                </div>
+
+                <div class="item">
+                    <div class="number">5</div>
+                    <p>Menjaga keamanan serta privasi digital.</p>
+                </div>
+
+                <div class="item">
+                    <div class="number">6</div>
+                    <p>Menghormati guru dan sesama peserta didik.</p>
+                </div>
+
+                <div class="item">
+                    <div class="number">7</div>
+                    <p>Menolak segala bentuk bullying dan cyberbullying.</p>
+                </div>
+
+                <div class="item">
+                    <div class="number">8</div>
+                    <p>Bertanggung jawab atas setiap tindakan dan hasil pekerjaan.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="declaration">
+        <h2>Pernyataan Komitmen</h2>
+
+        <p>
+            “Saya siap menjadi bagian dari lingkungan pembelajaran TKJ
+            yang menjunjung tinggi integritas akademik, etika digital,
+            dan nilai kemanusiaan. Saya akan belajar dengan jujur,
+            menggunakan teknologi secara bertanggung jawab, menghargai
+            sesama, serta terus memperbaiki diri menjadi pribadi yang
+            lebih baik.”
+        </p>
+
+        <div class="signature">
+            BERANI JUJUR • SIAP BERTANGGUNG JAWAB
+        </div>
+    </section>
+
+    <section class="closing">
+        <h2>Mari Wujudkan Kelas TKJ yang Berintegritas!</h2>
+
+        <div class="slogan">
+            Jujur dalam Kode. Bijak dalam Teknologi.<br>
+            Santun dalam Berinteraksi.
+        </div>
+
+        <p>
+            SMK Negeri 5 Semarang<br>
+            Integritas Dimulai dari Kita!
+        </p>
+    </section>
+
+    <div class="page-nav">
+        <a href="interface5.html">← Halaman Sebelumnya</a>
+        <a href="index.html">Kembali ke Beranda ↗</a>
+    </div>
+
+</main>
+
+<footer>
+    SMK Negeri 5 Semarang | Teknik Komputer dan Jaringan
+    <br>
+    Kampanye Integritas Akademik dan Etika Digital
+</footer>
+
+</body>
+</html>
