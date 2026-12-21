@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Integritas Digital Kelas TKJ</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #080f1e;
+            color: white;
+        }
+
+        /* NAVIGASI */
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: #0d1930;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        /* BERANDA */
+
+        .beranda {
+            min-height: 90vh;
+            padding: 100px 10%;
+            display: flex;
+            align-items: center;
+        }
+
+        .isi-beranda {
+            max-width: 750px;
+        }
+
+        .label {
+            color: #38bdf8;
+            margin-bottom: 20px;
+            font-size: 14px;
+            letter-spacing: 2px;
+        }
+
+        h1 {
+            font-size: 48px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .deskripsi {
+            color: #b8c5d9;
+            font-size: 17px;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .tombol {
+            display: inline-block;
+            background: #1677e8;
+            color: white;
+            padding: 14px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .tombol:hover {
+            background: #0ea5e9;
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                padding: 18px 5%;
+            }
+
+            nav a {
+                margin-left: 8px;
+                font-size: 12px;
+            }
+
+            h1 {
+                font-size: 34px;
+            }
+
+            .beranda {
+                padding: 70px 7%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGASI -->
+    <nav>
+        <div class="logo">INTEGRITAS TKJ</div>
+
+        <div>
+            <a href="#beranda">Beranda</a>
+            <a href="#halaman2">Integritas</a>
+        </div>
+    </nav>
+
+    <!-- INTERFACE 1 -->
+    <section class="beranda" id="beranda">
+
+        <div class="isi-beranda">
+
+            <p class="label">
+                SMK NEGERI 5 SEMARANG
+            </p>
+
+            <h1>
+                JUJUR DALAM KODE,
+                BERTANGGUNG JAWAB
+                DALAM TEKNOLOGI
+            </h1>
+
+            <p class="deskripsi">
+                Kampanye Integritas Akademik dan Etika Digital
+                Kelas Teknik Komputer dan Jaringan (TKJ).
+
+                Mari membangun lingkungan belajar yang jujur,
+                bertanggung jawab, dan saling menghargai
+                dalam menggunakan teknologi.
+            </p>
+
+            <a href="#halaman2" class="tombol">
+                Jelajahi Kampanye →
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- INTERFACE 2 AKAN DITAMBAHKAN DI SINI -->
+
+</body>
+</html>
