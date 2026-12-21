@@ -15,25 +15,30 @@
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background: #081426;
-    color: #eaf2ff;
+    background: #f3f8ff;
+    color: #183653;
     line-height: 1.7;
 }
 
+/* NAVBAR */
 header {
-    background: #0d1e36;
+    background: #ffffff;
     padding: 20px 7%;
-    border-bottom: 1px solid #1e3b60;
+    border-bottom: 1px solid #dce9f7;
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 12px rgba(30, 75, 120, 0.05);
 }
 
 .logo {
     font-size: 17px;
     font-weight: bold;
-    color: #55b7ff;
+    color: #1769a8;
 }
 
 nav {
@@ -43,14 +48,16 @@ nav {
 }
 
 nav a {
-    color: #c5d5e9;
+    color: #526b84;
     text-decoration: none;
     font-size: 13px;
+    transition: 0.3s;
 }
 
 nav a:hover,
 nav a.active {
-    color: #55b7ff;
+    color: #1685d4;
+    font-weight: bold;
 }
 
 .container {
@@ -59,6 +66,7 @@ nav a.active {
     margin: auto;
 }
 
+/* HERO */
 .hero {
     text-align: center;
     padding: 75px 0 45px;
@@ -66,9 +74,9 @@ nav a.active {
 
 .label {
     display: inline-block;
-    color: #55b7ff;
-    background: #102b49;
-    border: 1px solid #28649a;
+    color: #1769a8;
+    background: #e2f1ff;
+    border: 1px solid #c4e2fa;
     padding: 6px 15px;
     border-radius: 30px;
     font-size: 12px;
@@ -79,54 +87,61 @@ nav a.active {
     font-size: 38px;
     line-height: 1.3;
     margin-bottom: 15px;
+    color: #153b5d;
 }
 
 .hero h1 span {
-    color: #55b7ff;
+    color: #1685d4;
 }
 
 .hero p {
     max-width: 750px;
     margin: auto;
-    color: #aebed2;
+    color: #61778d;
     font-size: 15px;
 }
 
+/* INTRO */
 .intro {
-    background: #10233d;
-    border: 1px solid #23466d;
+    background: #ffffff;
+    border: 1px solid #dce9f7;
     border-left: 4px solid #39a9ff;
     padding: 25px;
     border-radius: 12px;
     margin-bottom: 45px;
+    box-shadow: 0 5px 18px rgba(30, 75, 120, 0.04);
 }
 
 .intro p {
-    color: #c8d7e9;
+    color: #526b84;
     font-size: 14px;
 }
 
+/* SECTION */
 .section-title {
     font-size: 25px;
     margin-bottom: 8px;
+    color: #153b5d;
 }
 
 .section-desc {
-    color: #aebed2;
+    color: #71869b;
     font-size: 14px;
     margin-bottom: 25px;
 }
 
+/* COMMITMENT */
 .commitment {
-    background: #10233d;
-    border: 1px solid #28649a;
+    background: #ffffff;
+    border: 1px solid #d5e6f7;
     border-radius: 15px;
     padding: 30px;
     margin-bottom: 30px;
+    box-shadow: 0 6px 20px rgba(30, 75, 120, 0.05);
 }
 
 .commitment h2 {
-    color: #55b7ff;
+    color: #1769a8;
     text-align: center;
     font-size: 23px;
     margin-bottom: 8px;
@@ -134,7 +149,7 @@ nav a.active {
 
 .commitment .subtitle {
     text-align: center;
-    color: #aebed2;
+    color: #71869b;
     font-size: 14px;
     margin-bottom: 25px;
 }
@@ -149,16 +164,23 @@ nav a.active {
     display: flex;
     align-items: flex-start;
     gap: 13px;
-    background: #0b1b30;
-    border: 1px solid #203e60;
+    background: #f5f9ff;
+    border: 1px solid #e0ebf7;
     border-radius: 10px;
     padding: 16px;
+    transition: 0.3s;
+}
+
+.item:hover {
+    transform: translateY(-3px);
+    border-color: #9bcdf2;
+    background: #edf6ff;
 }
 
 .number {
     min-width: 32px;
     height: 32px;
-    background: #1769a8;
+    background: #2386ce;
     color: white;
     display: flex;
     align-items: center;
@@ -169,13 +191,14 @@ nav a.active {
 }
 
 .item p {
-    color: #d5e4f5;
+    color: #405d78;
     font-size: 13px;
 }
 
+/* DECLARATION */
 .declaration {
-    background: linear-gradient(135deg, #123d65, #10233d);
-    border: 1px solid #3476aa;
+    background: linear-gradient(135deg, #e5f3ff, #f5faff);
+    border: 1px solid #c9e2f8;
     border-radius: 15px;
     padding: 35px;
     text-align: center;
@@ -183,13 +206,13 @@ nav a.active {
 }
 
 .declaration h2 {
-    color: #55b7ff;
+    color: #1769a8;
     font-size: 23px;
     margin-bottom: 18px;
 }
 
 .declaration p {
-    color: #d5e4f5;
+    color: #405d78;
     font-size: 15px;
     max-width: 750px;
     margin: auto;
@@ -197,11 +220,12 @@ nav a.active {
 
 .signature {
     margin-top: 25px;
-    color: #55b7ff;
+    color: #1685d4;
     font-weight: bold;
     font-size: 14px;
 }
 
+/* CLOSING */
 .closing {
     text-align: center;
     padding: 35px 15px;
@@ -210,51 +234,57 @@ nav a.active {
 
 .closing h2 {
     font-size: 27px;
-    color: #55b7ff;
+    color: #1769a8;
     margin-bottom: 15px;
 }
 
 .closing .slogan {
     font-size: 17px;
     font-weight: bold;
+    color: #254e72;
     margin-bottom: 15px;
 }
 
 .closing p {
-    color: #aebed2;
+    color: #71869b;
     font-size: 14px;
 }
 
+/* PAGE NAVIGATION */
 .page-nav {
     display: flex;
     justify-content: space-between;
     gap: 15px;
-    border-top: 1px solid #23466d;
+    border-top: 1px solid #dce9f7;
     padding: 25px 0 45px;
     margin-top: 20px;
 }
 
 .page-nav a {
     text-decoration: none;
-    color: #eaf2ff;
-    background: #12365a;
+    color: #ffffff;
+    background: #2386ce;
     padding: 12px 20px;
     border-radius: 8px;
     font-size: 13px;
+    transition: 0.3s;
 }
 
 .page-nav a:hover {
     background: #1769a8;
 }
 
+/* FOOTER */
 footer {
     text-align: center;
     padding: 22px;
-    background: #0d1e36;
-    color: #8297b1;
+    background: #ffffff;
+    border-top: 1px solid #dce9f7;
+    color: #71869b;
     font-size: 12px;
 }
 
+/* RESPONSIVE */
 @media (max-width: 750px) {
     header {
         flex-direction: column;
@@ -263,6 +293,10 @@ footer {
     nav {
         justify-content: center;
         gap: 13px;
+    }
+
+    .hero {
+        padding-top: 50px;
     }
 
     .hero h1 {
@@ -283,6 +317,18 @@ footer {
 
     .declaration {
         padding: 25px 18px;
+    }
+
+    .closing h2 {
+        font-size: 23px;
+    }
+
+    .page-nav {
+        flex-direction: column;
+    }
+
+    .page-nav a {
+        text-align: center;
     }
 }
 </style>
