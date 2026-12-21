@@ -16,8 +16,8 @@
 
         body {
             font-family: Arial, sans-serif;
-            background: #080f1e;
-            color: white;
+            background: #f3f8ff;
+            color: #183653;
         }
 
         /* NAVIGASI */
@@ -27,96 +27,203 @@
             justify-content: space-between;
             align-items: center;
             padding: 20px 8%;
-            background: #0d1930;
+            background: #ffffff;
             position: sticky;
             top: 0;
             z-index: 100;
+            box-shadow: 0 2px 12px rgba(24, 54, 83, 0.08);
         }
 
         .logo {
-            font-size: 20px;
+            font-size: 19px;
             font-weight: bold;
-            color: #38bdf8;
+            color: #1769a8;
         }
 
         nav a {
-            color: white;
+            color: #34536f;
             text-decoration: none;
-            margin-left: 20px;
+            margin-left: 22px;
             font-size: 14px;
+            font-weight: 600;
+            transition: 0.3s;
         }
 
         nav a:hover {
-            color: #38bdf8;
+            color: #1685d4;
         }
 
         /* BERANDA */
 
         .beranda {
-            min-height: 90vh;
-            padding: 100px 10%;
+            min-height: 88vh;
+            padding: 70px 10%;
             display: flex;
             align-items: center;
+            position: relative;
+            overflow: hidden;
+            background:
+                radial-gradient(circle at 85% 15%, #d7ebff 0, transparent 30%),
+                linear-gradient(120deg, #f4f9ff, #eaf4ff);
         }
 
         .isi-beranda {
-            max-width: 750px;
+            width: 100%;
+            max-width: 1150px;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 45px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .teks-beranda {
+            flex: 1;
+            max-width: 720px;
         }
 
         .label {
-            color: #38bdf8;
+            color: #1685d4;
             margin-bottom: 20px;
-            font-size: 14px;
+            font-size: 13px;
+            font-weight: bold;
             letter-spacing: 2px;
         }
 
         h1 {
-            font-size: 48px;
+            font-size: 45px;
             line-height: 1.2;
-            margin-bottom: 20px;
+            color: #153b5d;
+            margin-bottom: 22px;
+        }
+
+        h1 span {
+            color: #1685d4;
         }
 
         .deskripsi {
-            color: #b8c5d9;
-            font-size: 17px;
-            line-height: 1.8;
+            color: #58728c;
+            font-size: 16px;
+            line-height: 1.9;
             margin-bottom: 30px;
         }
 
         .tombol {
             display: inline-block;
-            background: #1677e8;
+            background: #1677c8;
             color: white;
             padding: 14px 25px;
-            border-radius: 6px;
+            border-radius: 7px;
             text-decoration: none;
             font-weight: bold;
+            font-size: 14px;
             transition: 0.3s;
+            box-shadow: 0 5px 15px rgba(22, 119, 200, 0.2);
         }
 
         .tombol:hover {
-            background: #0ea5e9;
+            background: #105f9f;
             transform: translateY(-3px);
+        }
+
+        /* FOTO SEKOLAH */
+
+        .foto-sekolah {
+            width: 205px;
+            height: 205px;
+            flex-shrink: 0;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 5px solid rgba(255, 255, 255, 0.9);
+            box-shadow: 0 10px 30px rgba(27, 77, 120, 0.15);
+            opacity: 0.85;
+            transform: rotate(2deg);
+            transition: 0.3s;
+        }
+
+        .foto-sekolah:hover {
+            opacity: 1;
+            transform: rotate(0deg) scale(1.03);
+        }
+
+        .foto-sekolah img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* BAGIAN BAWAH */
+
+        .identitas {
+            padding: 25px 10%;
+            background: #ffffff;
+            text-align: center;
+            border-top: 1px solid #e0ecf8;
+        }
+
+        .identitas p {
+            color: #66819b;
+            font-size: 13px;
+        }
+
+        .identitas strong {
+            color: #1769a8;
         }
 
         /* RESPONSIVE */
 
-        @media (max-width: 768px) {
-            nav {
-                padding: 18px 5%;
-            }
-
-            nav a {
-                margin-left: 8px;
-                font-size: 12px;
+        @media (max-width: 850px) {
+            .isi-beranda {
+                gap: 25px;
             }
 
             h1 {
-                font-size: 34px;
+                font-size: 36px;
+            }
+
+            .foto-sekolah {
+                width: 165px;
+                height: 165px;
+            }
+        }
+
+        @media (max-width: 650px) {
+            nav {
+                padding: 17px 5%;
+                flex-direction: column;
+                gap: 13px;
+            }
+
+            nav a {
+                margin: 0 7px;
+                font-size: 12px;
             }
 
             .beranda {
-                padding: 70px 7%;
+                padding: 55px 7%;
+                min-height: auto;
+            }
+
+            .isi-beranda {
+                flex-direction: column-reverse;
+                align-items: flex-start;
+                gap: 30px;
+            }
+
+            .foto-sekolah {
+                width: 125px;
+                height: 125px;
+                align-self: flex-end;
+            }
+
+            h1 {
+                font-size: 32px;
+            }
+
+            .deskripsi {
+                font-size: 14px;
             }
         }
     </style>
@@ -132,6 +239,10 @@
         <div>
             <a href="index.html">Beranda</a>
             <a href="interface2.html">Integritas</a>
+            <a href="interface3.html">Piagam</a>
+            <a href="interface4.html">Etika Digital</a>
+            <a href="interface5.html">Teknologi & AI</a>
+            <a href="interface6.html">Komitmen</a>
         </div>
     </nav>
 
@@ -141,31 +252,55 @@
 
         <div class="isi-beranda">
 
-            <p class="label">
-                SMK NEGERI 5 SEMARANG
-            </p>
+            <!-- BAGIAN TEKS -->
 
-            <h1>
-                JUJUR DALAM KODE,
-                BERTANGGUNG JAWAB
-                DALAM TEKNOLOGI
-            </h1>
+            <div class="teks-beranda">
 
-            <p class="deskripsi">
-                Kampanye Integritas Akademik dan Etika Digital
-                Kelas Teknik Komputer dan Jaringan (TKJ).
+                <p class="label">
+                    SMK NEGERI 5 SEMARANG
+                </p>
 
-                Mari membangun lingkungan belajar yang jujur,
-                bertanggung jawab, dan saling menghargai
-                dalam menggunakan teknologi.
-            </p>
+                <h1>
+                    JUJUR DALAM KODE,
+                    BERTANGGUNG JAWAB
+                    <span>DALAM TEKNOLOGI</span>
+                </h1>
 
-            <a href="interface2.html" class="tombol">
-                Jelajahi Kampanye →
-            </a>
+                <p class="deskripsi">
+                    Kampanye Integritas Akademik dan Etika Digital
+                    Kelas Teknik Komputer dan Jaringan (TKJ).
+
+                    Mari membangun lingkungan belajar yang jujur,
+                    bertanggung jawab, dan saling menghargai
+                    dalam menggunakan teknologi.
+                </p>
+
+                <a href="interface2.html" class="tombol">
+                    Jelajahi Kampanye →
+                </a>
+
+            </div>
+
+            <!-- FOTO SEKOLAH -->
+
+            <div class="foto-sekolah">
+                <img src="images/smkn5.jpg"
+                     alt="Foto SMK Negeri 5 Semarang">
+            </div>
 
         </div>
 
+    </section>
+
+    <!-- IDENTITAS SEKOLAH -->
+
+    <section class="identitas">
+        <p>
+            <strong>SMK Negeri 5 Semarang</strong>
+            | Teknik Komputer dan Jaringan
+            <br>
+            Kampanye Integritas Akademik dan Etika Digital
+        </p>
     </section>
 
 </body>
