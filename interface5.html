@@ -1,0 +1,507 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bijak Menggunakan Teknologi dan AI | Integritas Digital TKJ</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #081426;
+    color: #eaf2ff;
+    line-height: 1.7;
+}
+
+header {
+    background: #0d1e36;
+    padding: 20px 7%;
+    border-bottom: 1px solid #1e3b60;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 17px;
+    font-weight: bold;
+    color: #55b7ff;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #c5d5e9;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+nav a:hover,
+nav a.active {
+    color: #55b7ff;
+}
+
+.container {
+    width: 86%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.hero {
+    padding: 75px 0 45px;
+    text-align: center;
+}
+
+.label {
+    display: inline-block;
+    color: #55b7ff;
+    border: 1px solid #28649a;
+    background: #102b49;
+    padding: 6px 15px;
+    border-radius: 30px;
+    font-size: 12px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    line-height: 1.25;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #55b7ff;
+}
+
+.hero p {
+    max-width: 750px;
+    margin: auto;
+    color: #aebed2;
+    font-size: 15px;
+}
+
+.section {
+    padding: 35px 0;
+}
+
+.section-title {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.section-desc {
+    color: #aebed2;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.intro-box {
+    background: #10233d;
+    border: 1px solid #23466d;
+    border-left: 4px solid #39a9ff;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.intro-box p {
+    color: #c8d7e9;
+    font-size: 14px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: #10233d;
+    border: 1px solid #23466d;
+    padding: 23px;
+    border-radius: 13px;
+}
+
+.card h3 {
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.card ul {
+    padding-left: 20px;
+    color: #c5d4e7;
+    font-size: 13px;
+}
+
+.card li {
+    margin-bottom: 9px;
+}
+
+.allowed {
+    border-top: 4px solid #35c98b;
+}
+
+.not-allowed {
+    border-top: 4px solid #ff6b75;
+}
+
+.allowed h3 {
+    color: #53dba3;
+}
+
+.not-allowed h3 {
+    color: #ff858c;
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 13px;
+}
+
+.step {
+    background: #10233d;
+    border: 1px solid #23466d;
+    padding: 18px 13px;
+    border-radius: 12px;
+}
+
+.number {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #1769a8;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.step p {
+    font-size: 13px;
+    color: #c5d4e7;
+}
+
+.example-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.example {
+    padding: 23px;
+    border-radius: 12px;
+    background: #10233d;
+}
+
+.example.bad {
+    border: 1px solid #a8414d;
+}
+
+.example.good {
+    border: 1px solid #26845f;
+}
+
+.example h3 {
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+.example.bad h3 {
+    color: #ff858c;
+}
+
+.example.good h3 {
+    color: #53dba3;
+}
+
+.example p {
+    color: #c5d4e7;
+    font-size: 14px;
+}
+
+.reminder {
+    background: linear-gradient(120deg, #123c63, #10233d);
+    border: 1px solid #28649a;
+    padding: 28px;
+    border-radius: 13px;
+    text-align: center;
+    margin: 40px 0;
+}
+
+.reminder h2 {
+    color: #55b7ff;
+    margin-bottom: 12px;
+    font-size: 23px;
+}
+
+.reminder ul {
+    list-style: none;
+    color: #d5e4f5;
+    font-size: 14px;
+}
+
+.reminder li {
+    margin: 6px 0;
+}
+
+.closing {
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    color: #55b7ff;
+    margin: 35px 0;
+}
+
+.page-nav {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    border-top: 1px solid #23466d;
+    padding: 25px 0 45px;
+    margin-top: 25px;
+}
+
+.page-nav a {
+    text-decoration: none;
+    color: #eaf2ff;
+    background: #12365a;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.page-nav a:hover {
+    background: #1769a8;
+}
+
+footer {
+    text-align: center;
+    padding: 22px;
+    background: #0d1e36;
+    color: #8297b1;
+    font-size: 12px;
+}
+
+@media (max-width: 750px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 13px;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .grid,
+    .example-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .steps {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .container {
+        width: 90%;
+    }
+}
+
+@media (max-width: 450px) {
+    .steps {
+        grid-template-columns: 1fr;
+    }
+
+    .page-nav a {
+        padding: 10px 13px;
+        font-size: 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">INTEGRITAS DIGITAL TKJ</div>
+
+    <nav>
+        <a href="index.html">Beranda</a>
+        <a href="interface2.html">Integritas</a>
+        <a href="interface3.html">Piagam</a>
+        <a href="interface4.html">Etika Digital</a>
+        <a href="interface5.html" class="active">Teknologi & AI</a>
+        <a href="interface6.html">Komitmen</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <div class="label">HALAMAN 05 • LITERASI DIGITAL</div>
+
+        <h1>Bijak Menggunakan <span>Teknologi dan AI</span></h1>
+
+        <p>Teknologi Membantu, Integritas Tetap Utama</p>
+    </section>
+
+    <section class="intro-box">
+        <p>
+            Kecerdasan buatan atau Artificial Intelligence (AI) merupakan
+            teknologi yang dapat membantu peserta didik dalam mencari
+            informasi, memahami materi, menyusun ide, dan menyelesaikan
+            permasalahan teknis.
+            <br><br>
+            Dalam pembelajaran TKJ, AI dapat digunakan untuk mendukung
+            proses belajar, tetapi penggunaannya harus dilakukan secara
+            bijak dan bertanggung jawab.
+        </p>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Penggunaan AI dalam Pembelajaran</h2>
+        <p class="section-desc">
+            Kenali penggunaan AI yang tepat dan yang perlu dihindari.
+        </p>
+
+        <div class="grid">
+
+            <div class="card allowed">
+                <h3>✓ Penggunaan yang Diperbolehkan</h3>
+                <ul>
+                    <li>Meminta penjelasan mengenai konsep jaringan komputer dan subnetting.</li>
+                    <li>Meminta contoh kode program untuk dipelajari.</li>
+                    <li>Mencari alternatif penyebab gangguan jaringan.</li>
+                    <li>Meminta bantuan memahami perintah konfigurasi.</li>
+                    <li>Membantu menyusun kerangka laporan praktikum.</li>
+                    <li>Memperbaiki tata bahasa dan memahami istilah teknis.</li>
+                </ul>
+            </div>
+
+            <div class="card not-allowed">
+                <h3>✕ Penggunaan yang Tidak Diperbolehkan</h3>
+                <ul>
+                    <li>Mengumpulkan seluruh hasil jawaban AI tanpa memahami isinya sebagai pekerjaan pribadi.</li>
+                    <li>Menggunakan AI untuk menggantikan seluruh proses pengerjaan tugas yang harus dilakukan sendiri.</li>
+                    <li>Menggunakan informasi AI tanpa memeriksa kebenarannya.</li>
+                    <li>Membuat data atau hasil praktik palsu menggunakan AI.</li>
+                    <li>Menyembunyikan penggunaan AI ketika aturan tugas mewajibkan pengungkapan.</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">5 Langkah Menggunakan AI secara Bertanggung Jawab</h2>
+        <p class="section-desc">
+            Jangan langsung percaya pada jawaban AI. Lakukan langkah berikut.
+        </p>
+
+        <div class="steps">
+
+            <div class="step">
+                <div class="number">1</div>
+                <p>Gunakan AI untuk membantu memahami materi.</p>
+            </div>
+
+            <div class="step">
+                <div class="number">2</div>
+                <p>Periksa kembali informasi dan jawaban yang diberikan.</p>
+            </div>
+
+            <div class="step">
+                <div class="number">3</div>
+                <p>Pelajari serta pahami hasil yang diperoleh.</p>
+            </div>
+
+            <div class="step">
+                <div class="number">4</div>
+                <p>Uji kode atau konfigurasi secara langsung apabila berkaitan dengan praktik.</p>
+            </div>
+
+            <div class="step">
+                <div class="number">5</div>
+                <p>Cantumkan penggunaan AI sesuai ketentuan tugas.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Contoh Penggunaan AI dalam Tugas TKJ</h2>
+        <p class="section-desc">
+            Perhatikan perbedaan penggunaan AI yang kurang tepat dan yang benar.
+        </p>
+
+        <div class="example-grid">
+
+            <div class="example bad">
+                <h3>✕ Contoh Kurang Tepat</h3>
+                <p>
+                    Peserta didik meminta AI membuat laporan praktikum
+                    jaringan, kemudian langsung mengumpulkannya tanpa
+                    melakukan praktik dan tanpa memeriksa isi laporan.
+                </p>
+            </div>
+
+            <div class="example good">
+                <h3>✓ Contoh yang Tepat</h3>
+                <p>
+                    Peserta didik melakukan konfigurasi jaringan secara
+                    langsung, mencatat hasil pengujian, kemudian menggunakan
+                    AI untuk membantu memahami kesalahan konfigurasi dan
+                    memperbaiki penulisan laporan.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="reminder">
+        <h2>Ingat Sebelum Menggunakan AI!</h2>
+        <ul>
+            <li>AI membantu proses belajar, bukan menggantikan tanggung jawab.</li>
+            <li>Periksa kebenaran setiap informasi.</li>
+            <li>Pahami setiap kode atau jawaban yang digunakan.</li>
+            <li>Tetap jujur dalam menyampaikan hasil pekerjaan.</li>
+        </ul>
+    </section>
+
+    <div class="closing">
+        Jadilah pengguna teknologi yang cerdas, kritis, dan berintegritas!
+    </div>
+
+    <div class="page-nav">
+        <a href="interface4.html">← Halaman Sebelumnya</a>
+        <a href="interface6.html">Halaman Selanjutnya →</a>
+    </div>
+
+</main>
+
+<footer>
+    SMK Negeri 5 Semarang | Teknik Komputer dan Jaringan
+    <br>
+    Jujur dalam Kode. Bijak dalam Teknologi. Santun dalam Berinteraksi.
+</footer>
+
+</body>
+</html>
