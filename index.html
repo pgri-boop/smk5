@@ -91,11 +91,15 @@
             border-radius: 6px;
             text-decoration: none;
             font-weight: bold;
+            transition: 0.3s;
         }
 
         .tombol:hover {
             background: #0ea5e9;
+            transform: translateY(-3px);
         }
+
+        /* RESPONSIVE */
 
         @media (max-width: 768px) {
             nav {
@@ -121,16 +125,18 @@
 <body>
 
     <!-- NAVIGASI -->
+
     <nav>
         <div class="logo">INTEGRITAS TKJ</div>
 
         <div>
-            <a href="#beranda">Beranda</a>
-            <a href="#halaman2">Integritas</a>
+            <a href="index.html">Beranda</a>
+            <a href="interface2.html">Integritas</a>
         </div>
     </nav>
 
-    <!-- INTERFACE 1 -->
+    <!-- INTERFACE 1: BERANDA -->
+
     <section class="beranda" id="beranda">
 
         <div class="isi-beranda">
@@ -154,15 +160,13 @@
                 dalam menggunakan teknologi.
             </p>
 
-            <a href="#halaman2" class="tombol">
+            <a href="interface2.html" class="tombol">
                 Jelajahi Kampanye →
             </a>
 
         </div>
 
     </section>
-
-    <!-- INTERFACE 2 AKAN DITAMBAHKAN DI SINI -->
 
 </body>
 </html>
